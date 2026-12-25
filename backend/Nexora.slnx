@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Nexora.API/Nexora.API.csproj" />
+  <Project Path="Nexora.BLL/Nexora.BLL.csproj" />
+  <Project Path="Nexora.DAL/Nexora.DAL.csproj" />
+</Solution>
