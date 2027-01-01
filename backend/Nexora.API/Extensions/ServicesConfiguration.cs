@@ -1,3 +1,4 @@
+using Nexora.API.ExceptionHandling;
 using Serilog;
 
 namespace Nexora.API.Extensions;
@@ -9,6 +10,9 @@ public static class ServicesConfiguration
         services.AddSerilog((provider, logger) => logger
             .ReadFrom.Configuration(configuration)
             .ReadFrom.Services(provider));
+
+        services.AddProblemDetails();
+        services.AddExceptionHandler<GlobalExceptionHandler>();
 
         services.AddControllers();
         services.AddEndpointsApiExplorer();

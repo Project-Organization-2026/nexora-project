@@ -14,6 +14,9 @@ var app = builder.Build();
 
 app.UseSerilogRequestLogging();
 
+app.UseExceptionHandler();
+app.UseStatusCodePages();
+
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
